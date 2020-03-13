@@ -43,3 +43,9 @@ On base station, `sudo scp odroid@10.42.0.33:~/bags/*.bag .`
 - Increase playback speed of bag file with the `-r` option for the `rosbag` command. 
 - When processing the files inside a launch file, use the `required` tag on the rosbag node to close all nodes when bag file finishes. [Source](https://answers.ros.org/question/314099/postprocessing-bag-with-transform-node/)
 
+## 4. ROS Kinetic + Python 3 
+
+Follow [Medium tutorial](https://medium.com/@beta_b0t/how-to-setup-ros-with-python-3-44a69ca36674)
+Except for [ROS Kinetic](https://stackoverflow.com/questions/49221565/unable-to-use-cv-bridge-with-ros-kinetic-and-python3) for the vision_opencv part.
+
+**!Not working yet!**
