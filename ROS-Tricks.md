@@ -49,3 +49,8 @@ Follow [Medium tutorial](https://medium.com/@beta_b0t/how-to-setup-ros-with-pyth
 Except for [ROS Kinetic](https://stackoverflow.com/questions/49221565/unable-to-use-cv-bridge-with-ros-kinetic-and-python3) for the vision_opencv part.
 
 **!Not working yet!**
+
+This might help:
+```
+sudo -H pip3 install rosdep rospkg rosinstall_generator rosinstall wstool vcstools catkin_tools catkin_pkg pycryptodomex gnupg lz4
+```
