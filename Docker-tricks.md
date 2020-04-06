@@ -1,5 +1,13 @@
 # Docker Tricks
 
+## Post Install, [Give non-root access](https://docs.docker.com/install/linux/linux-postinstall/)
+
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+newgrp docker 
+```
+
 ## Create Image
 
 In new folder, create necessary files and `Dockerfile` file such as
