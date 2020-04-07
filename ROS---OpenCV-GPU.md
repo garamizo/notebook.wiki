@@ -1,3 +1,17 @@
+# Working way
+
+Install ROS desktop-full then compile OpenCV from source, with GPU and contrib packages.
+
+Then build ROS catkin packages using the alternate OpenCV:
+
+```
+catkin_make -DCMAKE_BUILD_TYPE=Release -DOpenCV_DIR=/home/garamizo/opencv_build/opencv
+```
+
+`/home/garamizo/opencv_build/opencv` contains the build directory.
+
+# Old way
+
 1. Install ROS desktop, but not the full version. Otherwise OpenCV (non-GPU) will be installed.
 
 2. [Install OpenCV-GPU](https://gist.github.com/raulqf/a3caa97db3f8760af33266a1475d0e5e)
