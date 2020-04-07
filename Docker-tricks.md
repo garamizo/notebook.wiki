@@ -81,3 +81,11 @@ docker start [container-name]
 
 - This is useful when the image lacks a dependency. You can manually solve the dependency, then restart the container.
 - Using this command, the `ENTRYPOINT` or `CMD` is executed in the background.
+
+## Docker for ROS
+
+Give access to devices (cam, serial port, etc) and is within the host network:
+
+```
+sudo docker run -it --privileged --net=host osrf/ros:kinetic-desktop-full bash
+```
