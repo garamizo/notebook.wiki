@@ -2,15 +2,15 @@
 
 ## 1. Develop ROS on a Jupyter Notebook
 
-1. Install Anaconda2 (Python 2)
-2. With Anaconda path enabled on `.bashrc`, run `pip install -U rosdep rosinstall_generator wstool rosinstall six vcstools`
+On a terminal, install pip and
 
-This will install some ROS packages on Python distro on the Anaconda2 folder.
+```
+python -m pip install jupyter
+python -m pip install notebook
+```
 
-Also, make sure that all dependencies of the pip installation is met.
+On VS Code, enable the python extension, and enjoy!
 
-3. Comment out Anaconda path modifier on `.bashrc` (`# export PATH="/home/garamizo/anaconda2/bin:$PATH"). 
-4. Start a new notebook with `~/anaconda2/bin/jupyter notebook`
 
 ## 2. Remote Access with SSH
 
